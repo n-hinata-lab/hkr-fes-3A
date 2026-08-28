@@ -102,10 +102,9 @@
       </div>
 
       <ul class="f_toppings-grid">
-        <li class="f_topping"><span class="f_topping-icon"></span>大根おろし</li>
+        <li class="f_topping"><span class="f_topping-icon"></span>天かす</li>
         <li class="f_topping"><span class="f_topping-icon"></span>しょうが</li>
         <li class="f_topping"><span class="f_topping-icon"></span>わさび</li>
-     
       </ul>
     </div>
 
@@ -123,10 +122,11 @@
       <ul class="toppings-grid">
         <li class="topping"><span class="topping-icon"></span>ねぎ</li>
         <li class="topping"><span class="topping-icon"></span>わかめ</li>
-        <li class="topping"><span class="topping-icon"></span>天かす</li>
-        <li class="topping"><span class="topping-icon"></span>のり</li>
+        <li class="topping"><span class="topping-icon"></span>大根おろし</li>
+        <li class="topping"><span class="topping-icon"></span>刻みのり</li>
         <li class="topping"><span class="topping-icon"></span>ポン酢</li>
         <li class="topping"><span class="topping-icon"></span>大盛り</li>
+
       </ul>
     </div>
     
@@ -144,6 +144,18 @@
     </div>
     <p class="gallery-caption">※ 写真はイメージです</p>
   </section>
+
+  <script type="text/javascript">  
+  function checkPassWorrd() {  
+    if ( document.getElementById("pass").value == "3Asoumendesu" ) {  // ここのvalueにパスワードの値を入れる  
+      location.href="video.html";  // URLは任意でOK
+    }  
+  }  
+</script>  
+<input type="password" id="pass">  
+<input type="button" onclick='checkPassWorrd()' value="認証">
+
+
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
